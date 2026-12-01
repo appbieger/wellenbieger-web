@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="web-kit:site" content="appbieger.github.io/wellenbieger-web">
+  <title>WellenBieger – Your internet traffic, live in the menu bar</title>
+  <meta name="description" content="WellenBieger shows the upload and download of your internet line as a live graph in the macOS menu bar, read directly from your router instead of your Mac.">
+  <link rel="canonical" href="https://appbieger.github.io/wellenbieger-web/en/">
+  <link rel="alternate" hreflang="de" href="https://appbieger.github.io/wellenbieger-web/">
+  <link rel="alternate" hreflang="en" href="https://appbieger.github.io/wellenbieger-web/en/">
+  <meta property="og:title" content="WellenBieger – Your internet traffic, live in the menu bar">
+  <meta property="og:description" content="WellenBieger shows the upload and download of your internet line as a live graph in the macOS menu bar, read directly from your router instead of your Mac.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://appbieger.github.io/wellenbieger-web/en/">
+  <meta property="og:site_name" content="WellenBieger">
+  <meta property="og:locale" content="en_US">
+  <link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../tokens.css">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="../assets/icon.svg" alt="" width="28" height="28"><span>WellenBieger</span></a>
+    <nav aria-label="Main">
+      <a href="https://github.com/appbieger/wellenbieger-app">GitHub</a>
+      <a href="../" hreflang="de" lang="de">Deutsch</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="hero">
+    <div class="wrap">
+      <span class="badge">In development</span>
+      <h1>Your internet traffic, live in the menu bar</h1>
+      <p class="lead">WellenBieger shows the upload and download of your internet line as a live graph in the macOS menu bar, read directly from your router instead of your Mac.</p>
+      <div class="actions">
+        <a class="button" href="https://github.com/appbieger/wellenbieger-app">Project on GitHub</a>
+      </div>
+      <div class="illustration">
+        <svg viewBox="0 0 640 220" role="img" aria-label="Example: download and upload as a live graph">
+          <g fill="none" stroke="var(--line)" stroke-width="1">
+            <line x1="0" y1="20" x2="640" y2="20"/><line x1="0" y1="110" x2="640" y2="110"/><line x1="0" y1="200" x2="640" y2="200"/>
+          </g>
+          <path d="M0 200 L0 150 C40 140 60 90 100 95 S160 160 200 150 S260 60 300 55 S360 120 400 115 S470 40 520 45 S600 130 640 120 L640 200 Z" fill="var(--download)" fill-opacity="0.18"/>
+          <path d="M0 150 C40 140 60 90 100 95 S160 160 200 150 S260 60 300 55 S360 120 400 115 S470 40 520 45 S600 130 640 120" fill="none" stroke="var(--download)" stroke-width="3"/>
+          <path d="M0 200 L0 185 C50 182 80 170 120 172 S200 188 240 182 S320 160 360 165 S440 186 480 180 S580 168 640 175 L640 200 Z" fill="var(--upload)" fill-opacity="0.2"/>
+          <path d="M0 185 C50 182 80 170 120 172 S200 188 240 182 S320 160 360 165 S440 186 480 180 S580 168 640 175" fill="none" stroke="var(--upload)" stroke-width="3"/>
+        </svg>
+        <p class="legend"><span class="dot download"></span>Download <span class="dot upload"></span>Upload <span class="hint">Illustration</span></p>
+      </div>
+    </div>
+  </div>
+
+  <section aria-labelledby="features">
+    <div class="wrap">
+      <h2 id="features">What WellenBieger does</h2>
+      <p class="intro">This is planned for version 1. WellenBieger is still in development, and details may change.</p>
+      <div class="grid">
+        <div class="card"><h3>One glance is enough</h3><p>Upload and download sit right in the menu bar as numbers or as a mini graph. One click opens the graph of the last 20 seconds.</p></div>
+        <div class="card"><h3>Straight from your router</h3><p>WellenBieger reads the traffic of your whole line from the router, not just your Mac's. You also see what other devices on your network are loading.</p></div>
+        <div class="card"><h3>Is the line full?</h3><p>The scale follows the bandwidth of your line, not the current peak. A full graph means a saturated line.</p></div>
+        <div class="card"><h3>See at once when nothing works</h3><p>When the router can't be reached, the display turns gray. Connection problems show up at a glance.</p></div>
+      </div>
+      <p class="note">The first version supports UniFi consoles such as the UniFi Dream Machine Pro.</p>
+    </div>
+  </section>
+
+  <section aria-labelledby="requirements">
+    <div class="wrap">
+      <h2 id="requirements">Requirements</h2>
+      <ul class="facts">
+        <li>macOS 14 Sonoma or later</li>
+        <li>A UniFi console with UniFi Network, such as a UniFi Dream Machine Pro</li>
+        <li>A local API key from UniFi Network under <strong>Settings &gt; Control Plane &gt; Integrations</strong></li>
+      </ul>
+    </div>
+  </section>
+
+  <section aria-labelledby="open-source">
+    <div class="wrap">
+      <h2 id="open-source">Open source and support</h2>
+      <ul class="facts">
+        <li>The source code is MIT licensed on <a href="https://github.com/appbieger/wellenbieger-app">GitHub</a>. Build the app yourself for free.</li>
+        <li>A signed build with automatic updates comes to the Mac App Store at launch.</li>
+        <li>Report bugs and request features in <a href="https://github.com/appbieger/wellenbieger-app/issues">GitHub Issues</a>, and ask questions in <a href="https://github.com/appbieger/wellenbieger-app/discussions">GitHub Discussions</a>. There is no email support.</li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 AppBieger – Stephan Tomforde</span>
+    <nav aria-label="Legal">
+      <a href="../impressum.html" hreflang="de">Legal notice</a>
+      <a href="../datenschutz.html" hreflang="de">Privacy policy</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>

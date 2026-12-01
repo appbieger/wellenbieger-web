@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="web-kit:site" content="appbieger.github.io/wellenbieger-web">
+  <title>WellenBieger – Dein Internet-Traffic, live in der Menüleiste</title>
+  <meta name="description" content="WellenBieger zeigt Upload und Download deiner Internetleitung als Live-Graph in der macOS-Menüleiste, direkt vom Router gelesen statt vom eigenen Mac.">
+  <link rel="canonical" href="https://appbieger.github.io/wellenbieger-web/">
+  <link rel="alternate" hreflang="de" href="https://appbieger.github.io/wellenbieger-web/">
+  <link rel="alternate" hreflang="en" href="https://appbieger.github.io/wellenbieger-web/en/">
+  <meta property="og:title" content="WellenBieger – Dein Internet-Traffic, live in der Menüleiste">
+  <meta property="og:description" content="WellenBieger zeigt Upload und Download deiner Internetleitung als Live-Graph in der macOS-Menüleiste, direkt vom Router gelesen statt vom eigenen Mac.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://appbieger.github.io/wellenbieger-web/">
+  <meta property="og:site_name" content="WellenBieger">
+  <meta property="og:locale" content="de_DE">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Zum Inhalt springen</a>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="assets/icon.svg" alt="" width="28" height="28"><span>WellenBieger</span></a>
+    <nav aria-label="Hauptnavigation">
+      <a href="https://github.com/appbieger/wellenbieger-app">GitHub</a>
+      <a href="en/" hreflang="en" lang="en">English</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="hero">
+    <div class="wrap">
+      <span class="badge">In Entwicklung</span>
+      <h1>Dein Internet-Traffic, live in der Menüleiste</h1>
+      <p class="lead">WellenBieger zeigt Upload und Download deiner Internetleitung als Live-Graph in der macOS-Menüleiste, direkt vom Router gelesen statt vom eigenen Mac.</p>
+      <div class="actions">
+        <a class="button" href="https://github.com/appbieger/wellenbieger-app">Projekt auf GitHub</a>
+      </div>
+      <div class="illustration">
+        <svg viewBox="0 0 640 220" role="img" aria-label="Beispiel: Download und Upload als Live-Graph">
+          <g fill="none" stroke="var(--line)" stroke-width="1">
+            <line x1="0" y1="20" x2="640" y2="20"/><line x1="0" y1="110" x2="640" y2="110"/><line x1="0" y1="200" x2="640" y2="200"/>
+          </g>
+          <path d="M0 200 L0 150 C40 140 60 90 100 95 S160 160 200 150 S260 60 300 55 S360 120 400 115 S470 40 520 45 S600 130 640 120 L640 200 Z" fill="var(--download)" fill-opacity="0.18"/>
+          <path d="M0 150 C40 140 60 90 100 95 S160 160 200 150 S260 60 300 55 S360 120 400 115 S470 40 520 45 S600 130 640 120" fill="none" stroke="var(--download)" stroke-width="3"/>
+          <path d="M0 200 L0 185 C50 182 80 170 120 172 S200 188 240 182 S320 160 360 165 S440 186 480 180 S580 168 640 175 L640 200 Z" fill="var(--upload)" fill-opacity="0.2"/>
+          <path d="M0 185 C50 182 80 170 120 172 S200 188 240 182 S320 160 360 165 S440 186 480 180 S580 168 640 175" fill="none" stroke="var(--upload)" stroke-width="3"/>
+        </svg>
+        <p class="legend"><span class="dot download"></span>Download <span class="dot upload"></span>Upload <span class="hint">Beispieldarstellung</span></p>
+      </div>
+    </div>
+  </div>
+
+  <section aria-labelledby="features">
+    <div class="wrap">
+      <h2 id="features">Was WellenBieger kann</h2>
+      <p class="intro">Das ist für Version 1 geplant. WellenBieger ist noch in Entwicklung, Details können sich ändern.</p>
+      <div class="grid">
+        <div class="card"><h3>Ein Blick genügt</h3><p>Upload und Download stehen als Zahlen oder als Mini-Graph direkt in der Menüleiste. Ein Klick öffnet den Graphen der letzten 20 Sekunden.</p></div>
+        <div class="card"><h3>Direkt vom Router</h3><p>WellenBieger liest den Traffic deiner ganzen Leitung vom Router, nicht nur den deines Macs. Du siehst also auch, was andere Geräte im Netz gerade laden.</p></div>
+        <div class="card"><h3>Ist die Leitung voll?</h3><p>Die Skala richtet sich nach der Bandbreite deiner Leitung, nicht nach dem aktuellen Höchstwert. Ein voller Graph heißt: Die Leitung ist ausgelastet.</p></div>
+        <div class="card"><h3>Sofort sichtbar, wenn nichts geht</h3><p>Ist der Router nicht erreichbar, wird die Anzeige grau. So erkennst du Verbindungsprobleme auf einen Blick.</p></div>
+      </div>
+      <p class="note">Die erste Version unterstützt UniFi-Konsolen wie die UniFi Dream Machine Pro.</p>
+    </div>
+  </section>
+
+  <section aria-labelledby="requirements">
+    <div class="wrap">
+      <h2 id="requirements">Voraussetzungen</h2>
+      <ul class="facts">
+        <li>macOS 14 Sonoma oder neuer</li>
+        <li>Eine UniFi-Konsole mit UniFi Network, zum Beispiel eine UniFi Dream Machine Pro</li>
+        <li>Ein lokaler API-Schlüssel aus UniFi Network unter <strong>Settings &gt; Control Plane &gt; Integrations</strong></li>
+      </ul>
+    </div>
+  </section>
+
+  <section aria-labelledby="open-source">
+    <div class="wrap">
+      <h2 id="open-source">Open Source und Support</h2>
+      <ul class="facts">
+        <li>Der Quellcode steht unter der MIT-Lizenz auf <a href="https://github.com/appbieger/wellenbieger-app">GitHub</a>. Wer möchte, baut die App kostenlos selbst.</li>
+        <li>Die fertig signierte Version mit automatischen Updates gibt es nach dem Start im Mac App Store.</li>
+        <li>Fehler und Wünsche meldest du in <a href="https://github.com/appbieger/wellenbieger-app/issues">GitHub Issues</a>, Fragen stellst du in <a href="https://github.com/appbieger/wellenbieger-app/discussions">GitHub Discussions</a>. Support per E-Mail gibt es nicht.</li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 AppBieger – Stephan Tomforde</span>
+    <nav aria-label="Rechtliches">
+      <a href="impressum.html">Impressum</a>
+      <a href="datenschutz.html">Datenschutz</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>
