@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://appbieger.github.io/wellenbieger-web/sitemap.xml
+Sitemap: https://wellenbieger.com/sitemap.xml

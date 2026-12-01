@@ -1,6 +1,6 @@
 # WellenBieger website
 
-Source of https://appbieger.github.io/wellenbieger-web/, the landing page for [WellenBieger](https://github.com/appbieger/wellenbieger-app).
+Source of https://wellenbieger.com/, the landing page for [WellenBieger](https://github.com/appbieger/wellenbieger-app).
 
 Plain HTML and CSS, published with GitHub Pages through the shared workflow in [appbieger/web-kit](https://github.com/appbieger/web-kit). The Impressum and the privacy policy come from web-kit at build time.
 

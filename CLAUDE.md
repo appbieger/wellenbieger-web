@@ -1,6 +1,6 @@
 # WellenBieger website
 
-Landing page for WellenBieger (https://github.com/appbieger/wellenbieger-app), published with GitHub Pages at https://appbieger.github.io/wellenbieger-web/.
+Landing page for WellenBieger (https://github.com/appbieger/wellenbieger-app), published with GitHub Pages at https://wellenbieger.com/.
 
 This site follows the appbieger website standards: https://github.com/appbieger/web-kit/blob/v1/STANDARDS.md (kit version 1). Read them at the start of every session. Rules in this file only add to them.
 
