@@ -63,7 +63,8 @@ footer a { color: var(--ink-soft); }
 .legend .download { background: var(--download); }
 .legend .upload { background: var(--upload); }
 .legend .hint { margin-left: auto; font-size: 13px; }
-.intro, .note { color: var(--ink-soft); max-width: 680px; }
+.intro { color: var(--ink-soft); max-width: 680px; }
 .intro { margin: -8px 0 24px; }
-.note { margin: 24px 0 0; }
+.facts ul { list-style: none; padding: 0; margin: 10px 0 0; display: grid; gap: 10px; }
+.trademark { flex-basis: 100%; margin: 0; }
 .grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 400px), 1fr)); }

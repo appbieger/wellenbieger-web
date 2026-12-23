@@ -6,12 +6,12 @@
   <meta name="color-scheme" content="light dark">
   <meta name="web-kit:site" content="wellenbieger.com">
   <title>WellenBieger – Dein Internet-Traffic, live in der Menüleiste</title>
-  <meta name="description" content="WellenBieger zeigt Upload und Download deiner Internetleitung als Live-Graph in der macOS-Menüleiste, direkt vom Router gelesen statt vom eigenen Mac.">
+  <meta name="description" content="WellenBieger zeigt Upload und Download deiner FRITZ!Box oder UniFi-Konsole als Live-Graph in der macOS-Menüleiste, direkt vom Router gelesen statt vom eigenen Mac.">
   <link rel="canonical" href="https://wellenbieger.com/">
   <link rel="alternate" hreflang="de" href="https://wellenbieger.com/">
   <link rel="alternate" hreflang="en" href="https://wellenbieger.com/en/">
   <meta property="og:title" content="WellenBieger – Dein Internet-Traffic, live in der Menüleiste">
-  <meta property="og:description" content="WellenBieger zeigt Upload und Download deiner Internetleitung als Live-Graph in der macOS-Menüleiste, direkt vom Router gelesen statt vom eigenen Mac.">
+  <meta property="og:description" content="WellenBieger zeigt Upload und Download deiner FRITZ!Box oder UniFi-Konsole als Live-Graph in der macOS-Menüleiste, direkt vom Router gelesen statt vom eigenen Mac.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://wellenbieger.com/">
   <meta property="og:site_name" content="WellenBieger">
@@ -38,7 +38,7 @@
     <div class="wrap">
       <span class="badge">In Entwicklung</span>
       <h1>Dein Internet-Traffic, live in der Menüleiste</h1>
-      <p class="lead">WellenBieger zeigt Upload und Download deiner Internetleitung als Live-Graph in der macOS-Menüleiste, direkt vom Router gelesen statt vom eigenen Mac.</p>
+      <p class="lead">WellenBieger zeigt Upload und Download deiner FRITZ!Box oder UniFi-Konsole als Live-Graph in der macOS-Menüleiste, direkt vom Router gelesen statt vom eigenen Mac.</p>
       <div class="actions">
         <a class="button" href="https://github.com/appbieger/wellenbieger-app">Projekt auf GitHub</a>
       </div>
@@ -66,8 +66,9 @@
         <div class="card"><h3>Direkt vom Router</h3><p>WellenBieger liest den Traffic deiner ganzen Leitung vom Router, nicht nur den deines Macs. Du siehst also auch, was andere Geräte im Netz gerade laden.</p></div>
         <div class="card"><h3>Ist die Leitung voll?</h3><p>Die Skala richtet sich nach der Bandbreite deiner Leitung, nicht nach dem aktuellen Höchstwert. Ein voller Graph heißt: Die Leitung ist ausgelastet.</p></div>
         <div class="card"><h3>Sofort sichtbar, wenn nichts geht</h3><p>Ist der Router nicht erreichbar, wird die Anzeige grau. So erkennst du Verbindungsprobleme auf einen Blick.</p></div>
+        <div class="card"><h3>Für FRITZ!Box und UniFi</h3><p>Bei der FRITZ!Box brauchst du kein Kennwort, und die Adresse <code>fritz.box</code> ist schon eingetragen. Bei UniFi meldest du dich mit einem lokalen API-Schlüssel an.</p></div>
+        <div class="card"><h3>Mehrere Router gleichzeitig</h3><p>Verbinde zum Beispiel eine FRITZ!Box und eine UniFi-Konsole. Jede Verbindung bekommt ihren eigenen Graphen, auch in der Menüleiste.</p></div>
       </div>
-      <p class="note">Die erste Version unterstützt UniFi-Konsolen wie die UniFi Dream Machine Pro.</p>
     </div>
   </section>
 
@@ -76,8 +77,12 @@
       <h2 id="requirements">Voraussetzungen</h2>
       <ul class="facts">
         <li>macOS 14 Sonoma oder neuer</li>
-        <li>Eine UniFi-Konsole mit UniFi Network, zum Beispiel eine UniFi Dream Machine Pro</li>
-        <li>Ein lokaler API-Schlüssel aus UniFi Network unter <strong>Settings &gt; Control Plane &gt; Integrations</strong></li>
+        <li>Mindestens einer dieser Router in deinem lokalen Netz:
+          <ul>
+            <li><strong>FRITZ!Box</strong>, die Statusinformationen über UPnP überträgt. Die Einstellung findest du in der FRITZ!Box unter <strong>Heimnetz &gt; Netzwerk &gt; Netzwerkeinstellungen</strong>.</li>
+            <li><strong>UniFi-Konsole</strong> mit Internetanschluss, zum Beispiel eine UniFi Dream Machine Pro, mit UniFi Network 9.0.120 oder neuer. Den lokalen API-Schlüssel legst du in UniFi Network unter <strong>Settings &gt; Control Plane &gt; Integrations</strong> an.</li>
+          </ul>
+        </li>
       </ul>
     </div>
   </section>
@@ -96,6 +101,7 @@
 
 <footer>
   <div class="wrap">
+    <p class="trademark">WellenBieger ist ein unabhängiges Projekt und steht in keiner Verbindung zu Ubiquiti Inc. oder FRITZ! GmbH (früher AVM).</p>
     <span>© 2026 AppBieger – Stephan Tomforde</span>
     <nav aria-label="Rechtliches">
       <a href="impressum.html">Impressum</a>

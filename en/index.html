@@ -6,12 +6,12 @@
   <meta name="color-scheme" content="light dark">
   <meta name="web-kit:site" content="wellenbieger.com">
   <title>WellenBieger – Your internet traffic, live in the menu bar</title>
-  <meta name="description" content="WellenBieger shows the upload and download of your internet line as a live graph in the macOS menu bar, read directly from your router instead of your Mac.">
+  <meta name="description" content="WellenBieger shows the upload and download of your FRITZ!Box or UniFi console as a live graph in the macOS menu bar, read directly from your router instead of your Mac.">
   <link rel="canonical" href="https://wellenbieger.com/en/">
   <link rel="alternate" hreflang="de" href="https://wellenbieger.com/">
   <link rel="alternate" hreflang="en" href="https://wellenbieger.com/en/">
   <meta property="og:title" content="WellenBieger – Your internet traffic, live in the menu bar">
-  <meta property="og:description" content="WellenBieger shows the upload and download of your internet line as a live graph in the macOS menu bar, read directly from your router instead of your Mac.">
+  <meta property="og:description" content="WellenBieger shows the upload and download of your FRITZ!Box or UniFi console as a live graph in the macOS menu bar, read directly from your router instead of your Mac.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://wellenbieger.com/en/">
   <meta property="og:site_name" content="WellenBieger">
@@ -38,7 +38,7 @@
     <div class="wrap">
       <span class="badge">In development</span>
       <h1>Your internet traffic, live in the menu bar</h1>
-      <p class="lead">WellenBieger shows the upload and download of your internet line as a live graph in the macOS menu bar, read directly from your router instead of your Mac.</p>
+      <p class="lead">WellenBieger shows the upload and download of your FRITZ!Box or UniFi console as a live graph in the macOS menu bar, read directly from your router instead of your Mac.</p>
       <div class="actions">
         <a class="button" href="https://github.com/appbieger/wellenbieger-app">Project on GitHub</a>
       </div>
@@ -66,8 +66,9 @@
         <div class="card"><h3>Straight from your router</h3><p>WellenBieger reads the traffic of your whole line from the router, not just your Mac's. You also see what other devices on your network are loading.</p></div>
         <div class="card"><h3>Is the line full?</h3><p>The scale follows the bandwidth of your line, not the current peak. A full graph means a saturated line.</p></div>
         <div class="card"><h3>See at once when nothing works</h3><p>When the router can't be reached, the display turns gray. Connection problems show up at a glance.</p></div>
+        <div class="card"><h3>For FRITZ!Box and UniFi</h3><p>A FRITZ!Box needs no password, and the address <code>fritz.box</code> is already filled in. For UniFi, you sign in with a local API key.</p></div>
+        <div class="card"><h3>Several routers at the same time</h3><p>Connect a FRITZ!Box and a UniFi console, for example. Each connection gets its own graph, in the menu bar too.</p></div>
       </div>
-      <p class="note">The first version supports UniFi consoles such as the UniFi Dream Machine Pro.</p>
     </div>
   </section>
 
@@ -76,8 +77,12 @@
       <h2 id="requirements">Requirements</h2>
       <ul class="facts">
         <li>macOS 14 Sonoma or later</li>
-        <li>A UniFi console with UniFi Network, such as a UniFi Dream Machine Pro</li>
-        <li>A local API key from UniFi Network under <strong>Settings &gt; Control Plane &gt; Integrations</strong></li>
+        <li>At least one of these routers in your local network:
+          <ul>
+            <li><strong>FRITZ!Box</strong> that transmits status information over UPnP. You find the setting in the FRITZ!Box under <strong>Home Network &gt; Network &gt; Network Settings</strong>.</li>
+            <li><strong>UniFi console</strong> with an internet port, such as a UniFi Dream Machine Pro, with UniFi Network 9.0.120 or later. Create the local API key in UniFi Network under <strong>Settings &gt; Control Plane &gt; Integrations</strong>.</li>
+          </ul>
+        </li>
       </ul>
     </div>
   </section>
@@ -96,6 +101,7 @@
 
 <footer>
   <div class="wrap">
+    <p class="trademark">WellenBieger is an independent project and isn't affiliated with Ubiquiti Inc. or FRITZ! GmbH (formerly AVM).</p>
     <span>© 2026 AppBieger – Stephan Tomforde</span>
     <nav aria-label="Legal">
       <a href="../impressum.html" hreflang="de">Legal notice</a>
