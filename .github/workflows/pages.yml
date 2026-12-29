@@ -17,3 +17,7 @@ concurrency:
 jobs:
   pages:
     uses: appbieger/web-kit/.github/workflows/pages.yml@v1
+    with:
+      # The v1 tag has no verantwortlicher.de.html yet, which the English privacy policy needs (ADR 0001). The other texts
+      # are the same there.
+      kit-ref: 83f73b93e9bdf153d5b2c49071d1016e6634b43b
